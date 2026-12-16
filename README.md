@@ -271,5 +271,6 @@ All evidence was obtained from authorized training sources. This repository is p
 
 ## Author
 
-**Adekunle Ogunyemi**
-Digital Forensics Investigator (Student) | Case DF-2026-009 | September 5, 2026
+**Adekunle Ogunyemi**  
+Digital Forensics Investigator (Student)  
+Case DF-2026-009 | September 5, 2026
